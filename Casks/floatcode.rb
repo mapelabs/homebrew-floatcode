@@ -1,6 +1,6 @@
 cask "floatcode" do
-  version "1.2.1-alpha"
-  sha256 "1bfe91a89b14bfe65d648d375c49f6c623f8433d79d68bb8348c2290d2119828"
+  version "1.2.2-alpha"
+  sha256 "87176ffa82da700b33ae452a576a6996c20ba7e1ef7c8bc0bf722f69300a80d5"
 
   url "https://storage.googleapis.com/floatcode.firebasestorage.app/releases/FloatCode.dmg"
   name "FloatCode"
